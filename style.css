@@ -1,0 +1,90 @@
+.black-div {
+  height: 50px;
+  width: 50px;
+  background-color: black;
+  border-radius: 5px;
+}
+.div1 {
+  width: 100%;
+  border-radius: 5px;
+  border: 5px solid red;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px 0px 15px 0;
+}
+.white-div {
+  height: 50px;
+  width: 50px;
+  background-color: white;
+  border-radius: 5px;
+  border: 5px dashed red;
+}
+.div2 {
+  width: 100%;
+  border-radius: 5px;
+  border: 5px solid red;
+  display: flex;
+  justify-content: right;
+  gap: 15px;
+  padding: 15px 0;
+  margin-top: 10px;
+}
+
+.dashed-div {
+  height: 50px;
+  width: 50px;
+  background-color: white;
+  border-radius: 5px;
+  border: 5px dashed red;
+}
+
+.div3 {
+  width: 100%;
+  border-radius: 5px;
+  border: 5px dashed red;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 10px;
+  margin-top: 10px;
+}
+
+.y {
+  height: 50px;
+  width: 50px;
+  background-color: white;
+  border-radius: 5px;
+  border: 5px dashed red;
+}
+
+.ragaca {
+  width: 100%;
+  border-radius: 5px;
+  border: 5px dashed black;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px 0;
+  margin-top: 10px;
+}
+
+.t {
+  height: 50px;
+  width: 50px;
+  background-color: white;
+  border-radius: 5px;
+  border: 5px dashed rgb(255, 0, 0);
+}
+
+.bolo {
+  width: 100%;
+  border-radius: 5px;
+  border: 5px dashed black;
+  display: flex;
+  align-items: end;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px 0;
+  margin-top: 10px;
+}
